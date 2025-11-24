@@ -1,0 +1,32 @@
+
+> learnchain-contract@1.0.0 deploy
+> npm run build && tsx deploy.ts
+
+
+> learnchain-contract@1.0.0 build
+> asc assembly/contracts/main.ts --target release --outFile build/main.wasm --optimize --optimizeLevel 3 --runtime stub
+
+[dotenv@17.2.3] injecting env (2) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+🚀 Starting LearnChain Smart Contract Deployment
+📡 Network: https://buildnet.massa.net/api/v2
+📝 Contract: build/main.wasm
+
+💼 Deploying from address: AU1evxqL3ECRy3Lu5TWgxnJiHeth5gBqyBST2kZGqGQvxfXQcWzV
+
+📏 Contract size: 25666 bytes
+💰 Estimated storage cost: 30.7992 MAS (30799200000 nanoMAS)
+
+🔄 Deploying contract...
+
+✅ Deployment successful!
+
+📋 Deployment Details:
+Contract Address: AS1MRbPymt7rLNCRuZ3sX67qohmhQTmV28Yh4b58JzoFa5uBTFJL
+
+💡 Next Steps:
+1. Save the contract address for future interactions
+2. Test contract functions using massa-web3
+3. Monitor transactions on the Massa BuildNet explorer:
+   https://buildnet-explorer.massa.net/address/AS1MRbPymt7rLNCRuZ3sX67qohmhQTmV28Yh4b58JzoFa5uBTFJL
+
+🎓 LearnChain is now live on Massa BuildNet!
