@@ -3,7 +3,7 @@ import { CourseCard } from '../components/ui/CourseCard'
 import { useLearnChain } from '../hooks/useLearnChain'
 import { useMassaWallet } from '../hooks/useMassaWallet'
 import { CATEGORY_LABELS } from '../config/contract'
-import type { Course } from '../types/contract'
+import type { Course, Enrollment } from '../types/contract'
 
 interface EnrollmentMap {
   [courseId: number]: number // courseId -> enrollmentId

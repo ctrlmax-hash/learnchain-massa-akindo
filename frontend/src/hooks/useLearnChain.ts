@@ -22,14 +22,11 @@ import { getReadOnlyProvider } from "../utils/readOnlyProvider";
  * Parse a Question from Args
  */
 function parseQuestion(args: Args): Question {
-  // @ts-expect-error - questionId is needed for parsing order but not used
   const _questionId = args.nextU64();
   const questionText = args.nextString();
-  // @ts-expect-error - questionType is needed for parsing order but not used
   const _questionType = args.nextU8();
   const correctAnswerIndex = args.nextU8(); // Changed from answerHash to correctAnswerIndex
   const points = args.nextU8();
-  // @ts-expect-error - explanation is needed for parsing order but not used
   const _explanation = args.nextString();
   const optionsLength = args.nextU32();
   const optionsData = args.nextUint8Array();
@@ -53,7 +50,6 @@ function parseQuestion(args: Args): Question {
  * Parse a Quiz from Args
  */
 function parseQuiz(args: Args): Quiz {
-  // @ts-expect-error - quizId is needed for parsing order but not used
   const _quizId = args.nextU64();
   const questionsLength = args.nextU32();
   const questionsData = args.nextUint8Array();
